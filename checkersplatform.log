@@ -1,0 +1,2402 @@
+2022-04-13 14:43:00.931264 log new session created
+2022-04-13 14:43:00.931423 load_game_rules game_name: '=' absent
+2022-04-13 14:43:00.931487 load_game_rules game_name: '=' absent
+2022-04-13 14:44:20.695027 log new session created
+2022-04-13 14:44:20.695201 load_game_rules game_name: '=' absent
+2022-04-13 14:44:20.695313 load_game_rules game_name: '=' absent
+2022-04-13 14:44:41.519784 log new session created
+2022-04-13 14:44:41.519950 load_game_rules game_name: '=' absent
+2022-04-13 14:44:41.520084 load_game_rules game_name: '=' absent
+2022-04-13 14:44:48.618743 log new session created
+2022-04-13 14:44:48.618931 load_game_rules game_name: '=' absent
+2022-04-13 14:44:48.619070 load_game_rules game_name: '=' absent
+2022-04-13 14:45:00.059724 log new session created
+2022-04-13 14:45:00.059902 load_game_rules game_name: '=' absent
+2022-04-13 14:45:00.060074 load_game_rules game_name: '=' absent
+2022-04-13 14:49:30.429008 log new session created
+2022-04-13 14:49:30.429142 load_game_rules game_name: '=' absent
+2022-04-13 14:50:25.714163 log new session created
+2022-04-13 15:25:49.735469 log new session created
+2022-04-13 15:26:16.019253 log new session created
+2022-04-13 15:27:23.736711 log new session created
+2022-04-13 15:27:33.022577 log log closed correctly
+2022-04-13 15:28:54.491897 log new session created
+2022-04-13 15:29:29.804034 log new session created
+2022-04-13 15:29:41.807152 log log closed correctly
+2022-04-13 15:33:17.535870 log new session created
+2022-04-13 15:36:19.109404 log new session created
+2022-04-13 15:36:35.760538 log new session created
+2022-04-13 15:36:40.502266 log log closed correctly
+2022-04-13 15:42:19.523435 log new session created
+2022-04-13 15:42:28.547281 log log closed correctly
+2022-04-13 15:43:02.778165 log new session created
+2022-04-13 15:44:14.359468 log log closed correctly
+2022-04-13 15:44:17.938595 log new session created
+2022-04-13 15:44:39.448804 log new session created
+2022-04-13 15:44:48.375369 log log closed correctly
+2022-04-13 15:45:38.052339 log new session created
+2022-04-13 15:46:47.220564 log new session created
+2022-04-13 15:46:53.767761 log log closed correctly
+2022-04-13 15:47:25.293717 log new session created
+2022-04-13 15:47:30.700496 log log closed correctly
+2022-04-13 15:48:00.058811 log new session created
+2022-04-13 15:48:05.696562 log log closed correctly
+2022-04-13 15:48:17.545985 log new session created
+2022-04-13 15:48:22.895994 log log closed correctly
+2022-04-13 15:50:06.421618 log new session created
+2022-04-13 15:50:10.136228 log log closed correctly
+2022-04-13 17:27:33.429378 log new session created
+2022-04-13 17:28:18.757554 log log closed correctly
+2022-04-13 17:33:49.302298 log new session created
+2022-04-13 17:33:49.302626 load_game_rules game_brd_add: no-numbers found
+2022-04-13 17:43:59.266422 log new session created
+2022-04-13 17:43:59.267649 load_game_rules game_brd_add -[2, 7, '1\n'] : no-numbers found
+2022-04-13 17:45:42.160060 log log closed correctly
+2022-04-13 17:53:31.748497 log new session created
+2022-04-13 17:53:31.748815 load_game_rules game_brd_add -[2, 7, '1\n'] : no-numbers found
+2022-04-13 17:57:08.997710 log new session created
+2022-04-13 17:57:08.998047 load_game_rules game_brd_add -[2, 7, '1\n'] : no-numbers found
+2022-04-13 17:58:00.711664 log new session created
+2022-04-13 17:58:00.712137 load_game_rules game_brd_add -[2, 7, '1\n'] : no-numbers found
+2022-04-13 17:58:15.834759 log new session created
+2022-04-13 17:58:15.835209 load_game_rules game_brd_add -[2, 7, '1\n'] : no-numbers found
+2022-04-13 17:58:42.787073 log log closed correctly
+2022-04-13 18:03:12.153063 log new session created
+2022-04-13 18:04:12.751455 log new session created
+2022-04-13 18:04:29.261670 log new session created
+2022-04-13 18:05:23.739579 log new session created
+2022-04-13 18:05:23.740258 load_game_rules game_brd_add: num_of_symbols != 3:['8', '7', '29', '7', '2']
+2022-04-13 18:05:49.178481 log log closed correctly
+2022-04-13 18:07:49.750828 log new session created
+2022-04-13 18:07:49.751406 load_game_rules game_brd_add: num_of_symbols != 3:['8', '7', '29', '7', '2']
+2022-04-13 18:08:00.611839 log log closed correctly
+2022-04-13 18:08:26.371408 log new session created
+2022-04-13 18:08:35.332491 log log closed correctly
+2022-04-13 18:08:41.368052 log new session created
+2022-04-13 18:08:48.521557 log log closed correctly
+2022-04-13 18:09:02.469341 log new session created
+2022-04-13 18:09:23.877906 log log closed correctly
+2022-04-13 18:09:43.097348 log new session created
+2022-04-13 18:10:33.585018 log log closed correctly
+2022-04-13 18:16:28.006235 log new session created
+2022-04-13 18:18:08.940422 log log closed correctly
+2022-04-13 18:18:11.505527 log new session created
+2022-04-13 18:18:20.971638 log log closed correctly
+2022-04-13 18:18:33.662428 log new session created
+2022-04-13 18:18:39.839273 log log closed correctly
+2022-04-13 18:19:08.019540 log new session created
+2022-04-13 18:19:42.413552 log log closed correctly
+2022-04-13 18:19:44.947690 log new session created
+2022-04-13 18:20:01.253894 log log closed correctly
+2022-04-13 18:20:44.150701 log new session created
+2022-04-13 18:20:52.795326 log log closed correctly
+2022-04-13 18:23:10.365543 log new session created
+2022-04-13 18:23:31.354195 log log closed correctly
+2022-04-13 18:23:33.858232 log new session created
+2022-04-13 18:23:43.889946 log log closed correctly
+2022-04-13 18:33:53.352196 log new session created
+2022-04-13 18:34:03.095976 log log closed correctly
+2022-04-13 18:35:26.065905 log new session created
+2022-04-13 18:35:32.366055 log log closed correctly
+2022-04-13 18:37:09.477386 log new session created
+2022-04-13 18:37:15.542024 log log closed correctly
+2022-04-13 18:37:46.366675 log new session created
+2022-04-13 18:37:53.880286 log log closed correctly
+2022-04-13 21:36:14.384315 log new session created
+2022-04-13 21:36:14.384841 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 21:36:14.384858 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 21:36:22.167690 log log closed correctly
+2022-04-13 21:37:37.049679 log new session created
+2022-04-13 21:37:37.050236 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 21:37:37.050258 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 21:37:49.181457 log log closed correctly
+2022-04-13 21:38:25.144821 log new session created
+2022-04-13 21:38:25.145354 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 21:38:25.145375 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 21:40:14.641326 log log closed correctly
+2022-04-13 21:40:16.966712 log new session created
+2022-04-13 21:40:16.967222 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 21:40:16.967256 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 21:40:37.504036 log log closed correctly
+2022-04-13 21:42:16.501162 log new session created
+2022-04-13 21:42:16.501674 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 21:42:16.501715 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 21:42:38.759016 log log closed correctly
+2022-04-13 22:05:02.879624 log new session created
+2022-04-13 22:05:02.880416 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 22:05:15.914766 log new session created
+2022-04-13 22:05:15.915484 load_game_rules tn_figures -['1', '2', '3\n'] : no-numbers found
+2022-04-13 22:05:15.915518 load_game_rules tn_directs -['2', '4', '6', '8\n'] : no-numbers found
+2022-04-13 22:06:09.089605 log log closed correctly
+2022-04-13 22:06:11.751137 log new session created
+2022-04-13 22:06:51.805157 log log closed correctly
+2022-04-13 22:06:55.765683 log new session created
+2022-04-13 22:07:27.277548 log log closed correctly
+2022-04-13 22:13:47.616905 log new session created
+2022-04-13 22:13:47.617655 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:13:47.617699 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:13:47.617705 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:13:47.617792 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-13 22:13:47.617803 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-13 22:13:47.617812 load_game_rules tn_action -[''] : no-numbers found
+2022-04-13 22:13:58.289790 log log closed correctly
+2022-04-13 22:14:37.906648 log new session created
+2022-04-13 22:14:37.907463 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:14:37.907494 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:14:37.907501 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-13 22:14:37.907577 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-13 22:14:37.907591 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-13 22:14:37.907603 load_game_rules tn_action -[''] : no-numbers found
+2022-04-13 22:15:23.475838 log log closed correctly
+2022-04-14 10:32:04.028708 log new session created
+2022-04-14 10:32:04.029213 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-14 10:32:04.029228 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-14 10:32:04.029234 load_game_rules tn_action -['типыфигур', 'убираемыеприперепрыгивании;0-любые', 'пустота-никакие'] : no-numbers found
+2022-04-14 10:32:04.029291 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 10:32:04.029301 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 10:32:04.029310 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 10:32:10.247011 log log closed correctly
+2022-04-14 10:42:02.478803 log new session created
+2022-04-14 10:42:02.479407 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 10:42:02.479426 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 10:42:02.479437 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 10:42:13.376914 log log closed correctly
+2022-04-14 10:42:58.525800 log new session created
+2022-04-14 10:42:58.526328 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 10:42:58.526342 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 10:42:58.526351 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 10:46:32.462495 log log closed correctly
+2022-04-14 11:16:56.474472 log new session created
+2022-04-14 11:16:56.475028 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 11:16:56.475042 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 11:16:56.475052 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 11:17:16.817462 log log closed correctly
+2022-04-14 11:18:17.306313 log new session created
+2022-04-14 11:18:17.306932 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 11:18:17.306950 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 11:18:17.306960 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 11:18:55.762703 log log closed correctly
+2022-04-14 11:19:48.972176 log new session created
+2022-04-14 11:19:48.972465 load_game_rules ft_player:ft_player = 10
+ max player count (4) exceed
+2022-04-14 11:19:48.972722 load_game_rules tn_jump -[''] : no-numbers found
+2022-04-14 11:19:48.972733 load_game_rules tn_replace -[''] : no-numbers found
+2022-04-14 11:19:48.972742 load_game_rules tn_action -[''] : no-numbers found
+2022-04-14 11:19:53.801921 log log closed correctly
+2022-04-14 11:26:24.664847 log new session created
+2022-04-14 11:26:24.665410 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:26:24.665426 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:26:24.665436 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:26:48.074726 log new session created
+2022-04-14 11:26:48.075837 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:26:48.075901 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:26:48.075918 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:26:54.639376 log log closed correctly
+2022-04-14 11:27:26.081910 log new session created
+2022-04-14 11:27:26.082467 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:27:26.082482 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:27:26.082492 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:28:51.830237 log new session created
+2022-04-14 11:28:51.831015 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:28:51.831051 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:28:51.831062 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:29:28.513881 log log closed correctly
+2022-04-14 11:31:24.354457 log new session created
+2022-04-14 11:31:24.355242 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:31:24.355291 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:31:24.355304 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:31:31.209134 log new session created
+2022-04-14 11:31:31.209754 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:31:31.209769 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:31:31.209779 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:33:51.279440 log new session created
+2022-04-14 11:33:51.279985 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:33:51.280000 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:33:51.280010 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:37:13.474252 log new session created
+2022-04-14 11:37:13.474770 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:37:13.474784 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:37:13.474793 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:37:24.368862 log log closed correctly
+2022-04-14 11:43:33.157039 log new session created
+2022-04-14 11:43:33.157570 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:43:33.157584 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:43:33.157594 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:45:46.679884 log new session created
+2022-04-14 11:45:46.680426 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:45:46.680441 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:45:46.680451 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:47:47.212036 log new session created
+2022-04-14 11:47:47.212626 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:47:47.212641 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:47:47.212651 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:47:52.442306 log log closed correctly
+2022-04-14 11:47:58.667664 log new session created
+2022-04-14 11:47:58.668180 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:47:58.668195 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:47:58.668204 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:48:10.757844 log log closed correctly
+2022-04-14 11:50:08.447617 log new session created
+2022-04-14 11:50:08.448332 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:50:08.448356 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:50:08.448367 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:50:21.336000 log log closed correctly
+2022-04-14 11:50:48.050420 log new session created
+2022-04-14 11:50:48.051017 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:50:48.051033 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:50:48.051043 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:50:59.497573 log new session created
+2022-04-14 11:50:59.498181 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:50:59.498199 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:50:59.498208 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:51:08.759441 log log closed correctly
+2022-04-14 11:51:29.394350 log new session created
+2022-04-14 11:51:29.394956 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:51:29.394976 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:51:29.394987 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:51:35.227331 log log closed correctly
+2022-04-14 11:51:43.198213 log new session created
+2022-04-14 11:51:43.198757 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:51:43.198774 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:51:43.198783 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:51:48.556324 log log closed correctly
+2022-04-14 11:52:10.933285 log new session created
+2022-04-14 11:52:10.933827 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:52:10.933841 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:52:10.933850 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:52:25.962870 log log closed correctly
+2022-04-14 11:52:40.760240 log new session created
+2022-04-14 11:52:40.760944 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:52:40.760963 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:52:40.760973 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:52:56.080652 log new session created
+2022-04-14 11:52:56.081231 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 11:52:56.081245 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 11:52:56.081255 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 11:53:03.432249 log log closed correctly
+2022-04-14 12:13:55.779369 log new session created
+2022-04-14 12:13:55.779905 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 12:13:55.779919 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 12:13:55.779929 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 12:13:58.948936 log log closed correctly
+2022-04-14 12:14:14.207997 log new session created
+2022-04-14 12:14:14.208700 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 12:14:14.208724 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 12:14:14.208736 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 12:14:28.565983 log log closed correctly
+2022-04-14 12:54:24.410078 log new session created
+2022-04-14 12:54:24.410814 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 12:54:24.410863 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 12:54:24.410878 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 12:54:34.369377 log log closed correctly
+2022-04-14 13:05:47.516734 log new session created
+2022-04-14 13:05:47.517371 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:05:47.517388 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:05:47.517397 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:07:57.416499 log new session created
+2022-04-14 13:07:57.417086 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:07:57.417102 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:07:57.417112 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:08:57.827400 log new session created
+2022-04-14 13:08:57.827968 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:08:57.827983 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:08:57.827993 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:09:16.259487 log log closed correctly
+2022-04-14 13:38:15.175263 log new session created
+2022-04-14 13:38:15.175827 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:38:15.175842 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:38:15.175852 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:40:24.218180 log new session created
+2022-04-14 13:40:24.218753 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:40:24.218770 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:40:24.218780 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:40:45.610906 log new session created
+2022-04-14 13:40:45.611482 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:40:45.611496 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:40:45.611507 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:41:50.300341 log new session created
+2022-04-14 13:41:50.301347 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:41:50.301383 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:41:50.301396 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:42:01.697984 log log closed correctly
+2022-04-14 13:42:55.144364 log new session created
+2022-04-14 13:42:55.144937 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:42:55.144952 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:42:55.144962 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:43:19.938673 log log closed correctly
+2022-04-14 13:43:51.509539 log new session created
+2022-04-14 13:43:51.510601 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:43:51.510623 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:43:51.510641 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:45:15.833164 log log closed correctly
+2022-04-14 13:45:34.151075 log new session created
+2022-04-14 13:45:34.151656 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:45:34.151670 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:45:34.151680 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:46:57.397810 log new session created
+2022-04-14 13:46:57.398400 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:46:57.398418 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:46:57.398430 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:48:27.083811 log log closed correctly
+2022-04-14 13:49:52.899655 log new session created
+2022-04-14 13:49:52.900307 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:49:52.900333 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:49:52.900344 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:50:14.393571 log log closed correctly
+2022-04-14 13:50:46.957528 log new session created
+2022-04-14 13:50:46.958145 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 13:50:46.958161 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 13:50:46.958171 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 13:51:19.806988 log log closed correctly
+2022-04-14 14:10:25.802527 log new session created
+2022-04-14 14:10:25.803104 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 14:10:25.803118 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 14:10:25.803128 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 14:10:40.431530 log log closed correctly
+2022-04-14 14:25:55.665152 log new session created
+2022-04-14 14:25:55.665691 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 14:25:55.665705 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 14:25:55.665715 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 14:28:06.089518 log new session created
+2022-04-14 14:28:06.090114 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 14:28:06.090128 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 14:28:06.090139 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 14:29:34.949743 log new session created
+2022-04-14 14:29:34.950323 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 14:29:34.950338 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 14:29:34.950349 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 14:36:37.325887 log log closed correctly
+2022-04-14 14:36:41.112655 log new session created
+2022-04-14 14:36:41.113320 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 14:36:41.113344 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 14:36:41.113354 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 14:37:13.065112 log log closed correctly
+2022-04-14 15:30:09.443488 log new session created
+2022-04-14 15:30:09.444032 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:30:09.444046 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:30:09.444056 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:32:22.008825 log log closed correctly
+2022-04-14 15:32:23.742110 log new session created
+2022-04-14 15:32:23.742779 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:32:23.742797 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:32:23.742806 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:32:23.742851 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:33:16.138417 log log closed correctly
+2022-04-14 15:33:18.649392 log new session created
+2022-04-14 15:33:18.650135 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:33:18.650150 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:33:18.650160 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:33:18.650208 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:35:51.267201 log log closed correctly
+2022-04-14 15:35:55.098627 log new session created
+2022-04-14 15:35:55.099165 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:35:55.099179 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:35:55.099189 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:35:55.099233 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:36:51.162520 log log closed correctly
+2022-04-14 15:36:52.755424 log new session created
+2022-04-14 15:36:52.755984 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:36:52.755999 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:36:52.756008 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:36:52.756054 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:37:14.955947 log log closed correctly
+2022-04-14 15:37:16.752824 log new session created
+2022-04-14 15:37:16.753653 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:37:16.753696 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:37:16.753709 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:37:16.753765 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:38:09.351192 log log closed correctly
+2022-04-14 15:40:39.199937 log new session created
+2022-04-14 15:40:39.200591 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:40:39.200608 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:40:39.200618 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:40:39.200667 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:04.063583 log new session created
+2022-04-14 15:42:04.064283 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:42:04.064321 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:42:04.064332 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:04.064389 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:40.862961 log new session created
+2022-04-14 15:42:40.863566 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:42:40.863583 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:42:40.863593 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:40.863640 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:55.232740 log new session created
+2022-04-14 15:42:55.233289 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:42:55.233306 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:42:55.233317 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:42:55.233364 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:45:09.242541 log log closed correctly
+2022-04-14 15:48:30.360533 log new session created
+2022-04-14 15:48:30.361119 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:48:30.361134 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:48:30.361144 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:48:30.361191 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:48:53.692069 log new session created
+2022-04-14 15:48:53.692664 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:48:53.692680 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:48:53.692690 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:48:53.692737 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:49:19.185434 log new session created
+2022-04-14 15:49:19.186077 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:49:19.186096 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:49:19.186108 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:49:19.186159 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:52:29.603728 log new session created
+2022-04-14 15:52:29.604759 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:52:29.604780 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:52:29.604790 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:52:29.604834 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:12.542762 log new session created
+2022-04-14 15:53:12.543628 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:53:12.543647 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:53:12.543655 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:12.543689 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:22.638124 log new session created
+2022-04-14 15:53:22.638714 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:53:22.638730 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:53:22.638740 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:22.638786 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:33.930569 log new session created
+2022-04-14 15:53:33.931576 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:53:33.931593 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:53:33.931603 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:33.931649 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:53.427103 log new session created
+2022-04-14 15:53:53.427745 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:53:53.427777 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:53:53.427789 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:53:53.427846 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:54:17.132993 log new session created
+2022-04-14 15:54:17.133616 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:54:17.133633 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:54:17.133643 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:54:17.133688 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:57:07.180066 log new session created
+2022-04-14 15:57:07.180613 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:57:07.180629 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:57:07.180639 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:57:07.180684 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:57:19.622889 log log closed correctly
+2022-04-14 15:59:03.376648 log new session created
+2022-04-14 15:59:03.377215 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:59:03.377229 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:59:03.377239 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:59:03.377284 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:59:18.596021 log log closed correctly
+2022-04-14 15:59:52.193977 log new session created
+2022-04-14 15:59:52.195274 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 15:59:52.195390 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 15:59:52.195412 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 15:59:52.195499 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 16:00:42.092580 log log closed correctly
+2022-04-14 16:01:46.440833 log new session created
+2022-04-14 16:01:46.441458 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 16:01:46.441476 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 16:01:46.441486 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 16:01:46.441531 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 16:02:11.347941 log log closed correctly
+2022-04-14 16:02:24.123421 log new session created
+2022-04-14 16:02:24.123990 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 16:02:24.124004 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 16:02:24.124013 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 16:02:24.124058 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 16:02:56.193489 log log closed correctly
+2022-04-14 22:01:01.425656 log new session created
+2022-04-14 22:01:01.426283 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:01:01.426299 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:01:01.426309 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:01:12.634856 log log closed correctly
+2022-04-14 22:01:17.724648 log new session created
+2022-04-14 22:01:17.725332 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:01:17.725349 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:01:17.725359 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:01:27.159511 log log closed correctly
+2022-04-14 22:04:14.895126 log new session created
+2022-04-14 22:04:14.895716 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:04:14.895730 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:04:14.895739 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:04:18.642037 log log closed correctly
+2022-04-14 22:06:50.355670 log new session created
+2022-04-14 22:06:50.356705 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:06:50.356732 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:06:50.356743 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:07:10.528266 log new session created
+2022-04-14 22:07:10.529176 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:07:10.529207 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:07:10.529219 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:07:36.588308 log new session created
+2022-04-14 22:07:36.589077 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:07:36.589105 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:07:36.589115 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:07:40.869960 log log closed correctly
+2022-04-14 22:10:21.984231 log new session created
+2022-04-14 22:10:21.984761 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:10:21.984775 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:10:21.984785 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:10:30.638473 log log closed correctly
+2022-04-14 22:10:36.437461 log new session created
+2022-04-14 22:10:36.438228 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:10:36.438258 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:10:36.438270 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:21:22.095393 log new session created
+2022-04-14 22:21:22.095979 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:21:22.095993 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:21:22.096003 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:21:55.124995 log log closed correctly
+2022-04-14 22:22:04.818050 log new session created
+2022-04-14 22:22:04.819187 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:22:04.819208 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:22:04.819218 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:22:21.715561 log log closed correctly
+2022-04-14 22:23:06.635670 log new session created
+2022-04-14 22:23:06.636373 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:23:06.636388 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:23:06.636398 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:23:27.729032 log log closed correctly
+2022-04-14 22:54:10.970284 log new session created
+2022-04-14 22:54:10.970880 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:54:10.970895 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:54:10.970905 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:55:08.545862 log new session created
+2022-04-14 22:55:08.546652 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:55:08.546671 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:55:08.546682 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:55:24.948251 log new session created
+2022-04-14 22:55:24.949659 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:55:24.949743 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:55:24.949767 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:56:30.473455 log new session created
+2022-04-14 22:56:30.474189 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:56:30.474205 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:56:30.474214 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 22:56:45.531093 log new session created
+2022-04-14 22:56:45.531963 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 22:56:45.532047 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 22:56:45.532074 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:02:07.662236 log new session created
+2022-04-14 23:02:07.662815 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:02:07.662829 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:02:07.662838 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:02:22.052930 log log closed correctly
+2022-04-14 23:18:32.719735 log new session created
+2022-04-14 23:18:32.720338 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:18:32.720354 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:18:32.720365 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:18:43.317131 log log closed correctly
+2022-04-14 23:19:20.012328 log new session created
+2022-04-14 23:19:20.012822 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:19:20.012836 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:19:20.012846 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:19:37.099058 log new session created
+2022-04-14 23:19:37.099561 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:19:37.099576 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:19:37.099585 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:20:51.712242 log new session created
+2022-04-14 23:20:51.712737 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:20:51.712752 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:20:51.712762 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:20:58.326336 log log closed correctly
+2022-04-14 23:22:20.221470 log new session created
+2022-04-14 23:22:20.222057 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:22:20.222076 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:22:20.222087 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:22:37.322030 log new session created
+2022-04-14 23:22:37.322540 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:22:37.322555 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:22:37.322565 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:24:00.111748 log new session created
+2022-04-14 23:24:00.112490 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:24:00.112518 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:24:00.112529 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:24:13.778267 log log closed correctly
+2022-04-14 23:25:15.404590 log new session created
+2022-04-14 23:25:15.405058 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:25:15.405071 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:25:15.405080 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:26:18.728212 log new session created
+2022-04-14 23:26:18.728594 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:26:18.728605 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:26:18.728612 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:26:46.696180 log new session created
+2022-04-14 23:26:46.696715 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:26:46.696730 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:26:46.696740 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:26:52.494268 log log closed correctly
+2022-04-14 23:33:12.503227 log new session created
+2022-04-14 23:33:12.503695 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:33:12.503709 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:33:12.503719 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:33:27.032601 log log closed correctly
+2022-04-14 23:33:41.485555 log new session created
+2022-04-14 23:33:41.486125 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:33:41.486141 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:33:41.486151 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:34:09.599569 log new session created
+2022-04-14 23:34:09.600119 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:34:09.600133 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:34:09.600143 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:34:49.215475 log log closed correctly
+2022-04-14 23:35:32.407518 log new session created
+2022-04-14 23:35:32.408067 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:35:32.408081 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:35:32.408091 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:35:44.776140 log log closed correctly
+2022-04-14 23:35:55.151455 log new session created
+2022-04-14 23:35:55.152031 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:35:55.152045 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:35:55.152055 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:36:05.570701 log log closed correctly
+2022-04-14 23:37:23.827102 log new session created
+2022-04-14 23:37:23.827658 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:37:23.827672 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:37:23.827682 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:37:46.991756 log log closed correctly
+2022-04-14 23:39:16.818278 log new session created
+2022-04-14 23:39:16.818869 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:39:16.818884 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:39:16.818894 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:39:25.390581 log log closed correctly
+2022-04-14 23:39:43.915690 log new session created
+2022-04-14 23:39:43.916271 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:39:43.916286 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:39:43.916296 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:39:54.128721 log log closed correctly
+2022-04-14 23:45:14.329727 log new session created
+2022-04-14 23:45:14.330276 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:45:14.330290 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:45:14.330300 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:45:20.022816 log log closed correctly
+2022-04-14 23:45:25.839064 log new session created
+2022-04-14 23:45:25.839977 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:45:25.840013 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:45:25.840026 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:45:30.311573 log log closed correctly
+2022-04-14 23:45:37.002115 log new session created
+2022-04-14 23:45:37.002704 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:45:37.002718 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:45:37.002728 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:45:42.506195 log log closed correctly
+2022-04-14 23:46:26.477286 log new session created
+2022-04-14 23:46:26.477913 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:46:26.477930 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:46:26.477940 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:46:32.900310 log log closed correctly
+2022-04-14 23:48:13.271184 log new session created
+2022-04-14 23:48:13.271753 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:48:13.271770 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:48:13.271780 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:48:58.580388 log log closed correctly
+2022-04-14 23:54:44.114023 log new session created
+2022-04-14 23:54:44.114558 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:54:44.114572 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:54:44.114582 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:54:51.766259 log log closed correctly
+2022-04-14 23:57:31.379273 log new session created
+2022-04-14 23:57:31.379885 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:57:31.379900 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:57:31.379909 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:58:33.101674 log new session created
+2022-04-14 23:58:33.102293 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-14 23:58:33.102308 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-14 23:58:33.102318 load_game_rules tn_action - [''] : no-numbers found
+2022-04-14 23:58:41.192566 log log closed correctly
+2022-04-15 00:00:00.650472 log new session created
+2022-04-15 00:00:00.651117 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:00:00.651137 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:00:00.651148 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:00:07.003821 log log closed correctly
+2022-04-15 00:00:32.690505 log new session created
+2022-04-15 00:00:32.691026 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:00:32.691040 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:00:32.691049 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:00:37.660657 log log closed correctly
+2022-04-15 00:00:59.582091 log new session created
+2022-04-15 00:00:59.582703 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:00:59.582724 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:00:59.582737 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:01:09.773307 log log closed correctly
+2022-04-15 00:01:19.490577 log new session created
+2022-04-15 00:01:19.491133 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:01:19.491152 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:01:19.491162 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:01:28.058491 log log closed correctly
+2022-04-15 00:01:33.835054 log new session created
+2022-04-15 00:01:33.835613 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:01:33.835628 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:01:33.835637 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:01:40.926231 log log closed correctly
+2022-04-15 00:02:00.896661 log new session created
+2022-04-15 00:02:00.897341 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:02:00.897359 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:02:00.897369 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:02:26.611006 log log closed correctly
+2022-04-15 00:04:56.405825 log new session created
+2022-04-15 00:04:56.406832 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:04:56.406853 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:04:56.406863 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:05:04.277039 log log closed correctly
+2022-04-15 00:05:12.179673 log new session created
+2022-04-15 00:05:12.180693 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:05:12.180715 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:05:12.180725 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:05:23.780385 log log closed correctly
+2022-04-15 00:06:01.243372 log new session created
+2022-04-15 00:06:01.244097 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:06:01.244122 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:06:01.244131 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:06:10.651138 log log closed correctly
+2022-04-15 00:06:22.225384 log new session created
+2022-04-15 00:06:22.225944 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:06:22.225959 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:06:22.225969 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:06:27.121894 log log closed correctly
+2022-04-15 00:06:35.036515 log new session created
+2022-04-15 00:06:35.037446 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:06:35.037483 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:06:35.037494 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:06:49.757823 log log closed correctly
+2022-04-15 00:07:28.167679 log new session created
+2022-04-15 00:07:28.168304 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:07:28.168319 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:07:28.168330 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:07:35.868305 log log closed correctly
+2022-04-15 00:08:04.216737 log new session created
+2022-04-15 00:08:04.217335 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:08:04.217352 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:08:04.217362 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:08:11.680016 log log closed correctly
+2022-04-15 00:09:33.428553 log new session created
+2022-04-15 00:09:33.429215 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:09:33.429231 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:09:33.429240 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:09:37.558542 log log closed correctly
+2022-04-15 00:10:06.140464 log new session created
+2022-04-15 00:10:06.141087 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:10:06.141105 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:10:06.141115 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:10:10.745088 log log closed correctly
+2022-04-15 00:11:05.174751 log new session created
+2022-04-15 00:11:05.175326 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:11:05.175341 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:11:05.175351 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:11:10.747903 log log closed correctly
+2022-04-15 00:11:17.390356 log new session created
+2022-04-15 00:11:17.390924 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:11:17.390940 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:11:17.390950 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:11:36.670752 log log closed correctly
+2022-04-15 00:27:17.155175 log new session created
+2022-04-15 00:27:17.155704 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:27:17.155719 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:27:17.155728 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:27:33.493008 log log closed correctly
+2022-04-15 00:28:06.747327 log new session created
+2022-04-15 00:28:06.747867 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:28:06.747881 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:28:06.747893 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:28:35.124558 log log closed correctly
+2022-04-15 00:32:50.761743 log new session created
+2022-04-15 00:32:50.763444 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:32:50.763508 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:32:50.763522 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:33:04.571548 log new session created
+2022-04-15 00:33:04.572042 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:33:04.572055 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:33:04.572064 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:33:21.713172 log log closed correctly
+2022-04-15 00:37:38.720862 log new session created
+2022-04-15 00:37:38.721415 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:37:38.721430 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:37:38.721440 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:37:49.916518 log log closed correctly
+2022-04-15 00:38:54.091743 log new session created
+2022-04-15 00:38:54.092286 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:38:54.092300 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:38:54.092309 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:39:03.855237 log log closed correctly
+2022-04-15 00:40:06.763491 log new session created
+2022-04-15 00:40:06.764735 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:40:06.764802 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:40:06.764819 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:40:13.031905 log log closed correctly
+2022-04-15 00:40:35.743820 log new session created
+2022-04-15 00:40:35.744497 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:40:35.744514 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:40:35.744526 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:40:43.194718 log log closed correctly
+2022-04-15 00:41:04.739233 log new session created
+2022-04-15 00:41:04.739843 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:41:04.739861 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:41:04.739871 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:41:14.872856 log new session created
+2022-04-15 00:41:14.873617 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:41:14.873638 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:41:14.873649 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:41:42.105583 log new session created
+2022-04-15 00:41:42.106236 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:41:42.106256 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:41:42.106268 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:42:10.660439 log new session created
+2022-04-15 00:42:10.661052 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:42:10.661071 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:42:10.661082 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:42:21.706544 log new session created
+2022-04-15 00:42:21.707081 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:42:21.707097 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:42:21.707106 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:43:02.710997 log new session created
+2022-04-15 00:43:02.711565 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:43:02.711598 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:43:02.711609 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:43:18.160044 log new session created
+2022-04-15 00:43:18.160575 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:43:18.160589 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:43:18.160599 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:43:30.164443 log new session created
+2022-04-15 00:43:30.165097 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:43:30.165115 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:43:30.165125 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:43:50.557323 log log closed correctly
+2022-04-15 00:46:17.778749 log new session created
+2022-04-15 00:46:17.779308 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:46:17.779324 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:46:17.779333 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:46:43.619027 log new session created
+2022-04-15 00:46:43.619586 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:46:43.619601 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:46:43.619612 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:47:02.504138 log new session created
+2022-04-15 00:47:02.505217 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:47:02.505269 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:47:02.505280 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:47:23.174148 log new session created
+2022-04-15 00:47:23.174729 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:47:23.174745 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:47:23.174754 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:48:07.746979 log new session created
+2022-04-15 00:48:07.747466 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:48:07.747479 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:48:07.747488 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:48:18.514541 log new session created
+2022-04-15 00:48:18.515179 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:48:18.515195 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:48:18.515204 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:48:34.630211 log new session created
+2022-04-15 00:48:34.630795 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:48:34.630814 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:48:34.630824 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:48:47.244736 log new session created
+2022-04-15 00:48:47.245132 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:48:47.245495 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:48:47.245501 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:48:58.870779 log new session created
+2022-04-15 00:48:58.871385 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:48:58.871401 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:48:58.871411 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:49:53.361145 log new session created
+2022-04-15 00:49:53.361626 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:49:53.361639 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:49:53.361648 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:50:16.716789 log new session created
+2022-04-15 00:50:16.717334 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:50:16.717349 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:50:16.717358 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:50:32.861541 log new session created
+2022-04-15 00:50:32.862098 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:50:32.862112 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:50:32.862122 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:51:01.183932 log new session created
+2022-04-15 00:51:01.184499 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:51:01.184518 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:51:01.184527 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:51:53.177795 log new session created
+2022-04-15 00:51:53.178294 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:51:53.178310 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:51:53.178320 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:51:57.771989 log log closed correctly
+2022-04-15 00:52:11.655581 log new session created
+2022-04-15 00:52:11.656144 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:52:11.656161 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:52:11.656171 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:53:01.687097 log new session created
+2022-04-15 00:53:01.687742 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:53:01.687790 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:53:01.687804 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:53:19.610239 log new session created
+2022-04-15 00:53:19.610776 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:53:19.610791 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:53:19.610800 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:53:39.720350 log new session created
+2022-04-15 00:53:39.720881 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:53:39.720898 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:53:39.720908 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:53:57.370455 log new session created
+2022-04-15 00:53:57.370955 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:53:57.370969 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:53:57.370979 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:54:08.311557 log log closed correctly
+2022-04-15 00:54:49.912471 log new session created
+2022-04-15 00:54:49.913227 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:54:49.913262 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:54:49.913275 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:55:17.513699 log new session created
+2022-04-15 00:55:17.514233 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:55:17.514250 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:55:17.514260 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:55:37.168148 log new session created
+2022-04-15 00:55:37.168918 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:55:37.168966 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:55:37.168979 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:56:01.710959 log new session created
+2022-04-15 00:56:01.711620 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:56:01.711636 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:56:01.711646 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:56:37.942914 log new session created
+2022-04-15 00:56:37.943413 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:56:37.943428 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:56:37.943437 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:57:28.074608 log new session created
+2022-04-15 00:57:28.075141 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:57:28.075157 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:57:28.075167 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:57:49.665255 log new session created
+2022-04-15 00:57:49.665807 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 00:57:49.665826 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 00:57:49.665837 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 00:58:21.740853 log log closed correctly
+2022-04-15 11:10:59.419447 log new session created
+2022-04-15 11:10:59.419951 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 11:27:01.503811 log new session created
+2022-04-15 11:29:22.777146 log new session created
+2022-04-15 11:31:23.019512 log new session created
+2022-04-15 11:33:49.885914 log new session created
+2022-04-15 11:35:44.656618 log new session created
+2022-04-15 11:35:44.657162 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 11:35:44.657177 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 11:35:44.657186 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 11:35:54.450024 log log closed correctly
+2022-04-15 11:36:08.991225 log new session created
+2022-04-15 11:37:04.452160 log new session created
+2022-04-15 11:40:53.591446 log new session created
+2022-04-15 11:41:24.660194 log log closed correctly
+2022-04-15 11:46:14.150653 log new session created
+2022-04-15 11:46:18.615771 log log closed correctly
+2022-04-15 11:52:45.132091 log new session created
+2022-04-15 11:52:50.929232 log log closed correctly
+2022-04-15 11:53:41.104532 log new session created
+2022-04-15 11:53:45.353680 log log closed correctly
+2022-04-15 11:55:44.926119 log new session created
+2022-04-15 11:55:51.012206 log log closed correctly
+2022-04-15 11:56:04.123716 log new session created
+2022-04-15 11:56:09.036668 log log closed correctly
+2022-04-15 11:56:47.202979 log new session created
+2022-04-15 11:56:54.311894 log log closed correctly
+2022-04-15 11:57:04.320234 log new session created
+2022-04-15 11:57:08.766650 log log closed correctly
+2022-04-15 11:57:34.255470 log new session created
+2022-04-15 11:57:40.016063 log log closed correctly
+2022-04-15 11:57:50.240537 log new session created
+2022-04-15 11:58:13.489061 log new session created
+2022-04-15 11:58:34.448814 log new session created
+2022-04-15 11:59:03.279025 log new session created
+2022-04-15 11:59:47.185682 log new session created
+2022-04-15 12:00:00.469745 log new session created
+2022-04-15 12:00:37.832370 log new session created
+2022-04-15 12:01:10.035162 log new session created
+2022-04-15 12:01:37.043902 log new session created
+2022-04-15 12:01:47.748483 log new session created
+2022-04-15 12:02:07.246783 log new session created
+2022-04-15 12:04:43.655641 log new session created
+2022-04-15 12:04:57.110913 log new session created
+2022-04-15 12:05:07.781877 log new session created
+2022-04-15 12:06:06.441154 log new session created
+2022-04-15 12:06:43.483844 log new session created
+2022-04-15 12:07:40.682432 log new session created
+2022-04-15 12:07:47.581185 log log closed correctly
+2022-04-15 12:08:18.491455 log new session created
+2022-04-15 12:08:31.627052 log log closed correctly
+2022-04-15 12:12:49.787192 log new session created
+2022-04-15 12:15:07.911285 log new session created
+2022-04-15 12:15:16.621803 log log closed correctly
+2022-04-15 12:19:04.141598 log new session created
+2022-04-15 12:19:25.515263 log new session created
+2022-04-15 12:19:34.587514 log log closed correctly
+2022-04-15 12:19:59.967872 log new session created
+2022-04-15 12:20:06.670374 log log closed correctly
+2022-04-15 12:20:46.114458 log new session created
+2022-04-15 12:21:15.078057 log log closed correctly
+2022-04-15 12:26:00.621738 log new session created
+2022-04-15 12:26:08.748663 log log closed correctly
+2022-04-15 12:27:09.897006 log new session created
+2022-04-15 12:27:30.028147 log log closed correctly
+2022-04-15 12:27:31.966837 log new session created
+2022-04-15 12:28:46.976078 log log closed correctly
+2022-04-15 12:30:59.565352 log new session created
+2022-04-15 12:31:26.278152 log log closed correctly
+2022-04-15 12:31:50.021304 log new session created
+2022-04-15 12:31:59.048211 log log closed correctly
+2022-04-15 12:34:34.248350 log new session created
+2022-04-15 12:34:48.740722 log new session created
+2022-04-15 12:34:52.357459 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 12:34:52.357492 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 12:34:52.357507 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 12:34:53.908085 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 12:34:53.908113 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 12:34:53.908127 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 12:35:02.260958 log log closed correctly
+2022-04-15 12:44:00.028873 log new session created
+2022-04-15 12:44:03.954262 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 12:44:03.954295 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 12:44:03.954311 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 12:44:15.991830 log log closed correctly
+2022-04-15 12:54:05.562062 log new session created
+2022-04-15 12:54:12.809419 log log closed correctly
+2022-04-15 13:00:37.677187 log new session created
+2022-04-15 13:00:42.654435 log log closed correctly
+2022-04-15 13:01:30.550681 log new session created
+2022-04-15 13:01:39.612152 load_game_rules file  not exists. create empty
+2022-04-15 13:01:58.028714 log new session created
+2022-04-15 13:04:18.228589 log new session created
+2022-04-15 13:04:32.054911 log log closed correctly
+2022-04-15 13:05:08.903642 log new session created
+2022-04-15 13:05:23.575758 load_game_rules file  not exists. create empty
+2022-04-15 13:06:46.635901 log new session created
+2022-04-15 13:06:52.271050 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:06:52.271086 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:06:52.271102 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:06:56.417245 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:06:56.417273 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:06:56.417288 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:07:00.776773 log log closed correctly
+2022-04-15 13:07:24.992559 log new session created
+2022-04-15 13:07:30.731205 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:07:30.731245 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:07:30.731260 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:07:32.271165 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:07:32.271192 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:07:32.271207 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:07:35.758114 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:07:35.758142 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:07:35.758157 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:07:37.932435 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:07:37.932465 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:07:37.932480 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:07:42.531024 log log closed correctly
+2022-04-15 13:07:55.472868 log new session created
+2022-04-15 13:07:59.413766 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:07:59.413797 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:07:59.413813 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:08:11.180764 log log closed correctly
+2022-04-15 13:08:41.935391 log new session created
+2022-04-15 13:08:45.701768 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:08:45.701802 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:08:45.701818 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:08:48.625468 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:08:48.625497 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:08:48.625511 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:08:52.150810 log log closed correctly
+2022-04-15 13:10:33.081684 log new session created
+2022-04-15 13:10:37.406770 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:10:37.406802 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:10:37.406818 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:10:41.157010 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:10:41.157037 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:10:41.157053 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:10:43.034082 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:10:43.034110 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:10:43.034125 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:10:46.745369 log log closed correctly
+2022-04-15 13:11:20.836223 log new session created
+2022-04-15 13:11:29.628461 log new session created
+2022-04-15 13:11:33.173504 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:11:33.173537 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:11:33.173552 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:11:36.201570 log log closed correctly
+2022-04-15 13:12:22.994870 log new session created
+2022-04-15 13:12:26.273099 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:12:26.273132 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:12:26.273147 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:13:42.363624 log new session created
+2022-04-15 13:14:19.022477 log new session created
+2022-04-15 13:14:22.095717 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:14:22.095751 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:14:22.095767 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:14:40.400902 log log closed correctly
+2022-04-15 13:16:45.695971 log new session created
+2022-04-15 13:16:48.989754 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:16:48.989789 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:16:48.989804 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:17:01.356215 log log closed correctly
+2022-04-15 13:17:33.277138 log new session created
+2022-04-15 13:17:38.301587 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:17:38.301619 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:17:38.301635 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:17:47.693403 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:17:47.693430 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:17:47.693445 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:17:53.298350 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:17:53.298378 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:17:53.298394 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:17:56.751607 log log closed correctly
+2022-04-15 13:18:40.428353 log new session created
+2022-04-15 13:18:45.253395 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 13:18:45.253428 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 13:18:45.253443 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 13:25:38.348024 log log closed correctly
+2022-04-15 16:16:53.918761 log new session created
+2022-04-15 16:17:04.643778 load_game_rules file  not exists. create empty
+2022-04-15 16:18:24.969618 log new session created
+2022-04-15 16:18:36.248602 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 16:18:36.248637 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 16:18:36.248652 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 16:18:46.138475 log log closed correctly
+2022-04-15 16:20:11.832963 log new session created
+2022-04-15 16:20:15.441285 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 16:20:15.441318 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 16:20:15.441333 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 16:20:18.802022 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 16:20:18.802050 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 16:20:18.802065 load_game_rules tn_action - [''] : no-numbers found
+2022-04-15 16:26:27.364563 log log closed correctly
+2022-04-15 17:52:56.636046 log new session created
+2022-04-15 17:53:01.441411 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 17:53:01.441445 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 17:54:21.069703 log new session created
+2022-04-15 17:54:24.175766 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 17:54:24.175802 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 17:54:24.175881 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:54:24.175890 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:54:24.175896 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:54:24.175902 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:54:24.175909 load_game_rules tn_action - ['2,4,6,8', '2,3', '1', '0,None'] : not loaded
+2022-04-15 17:54:24.175967 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 17:54:24.175981 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 17:54:24.176043 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:54:24.176050 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:54:24.176056 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:54:24.176062 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:54:24.176068 load_game_rules tn_action - ['2,4,6,8', '1', '2,3', '0,None'] : not loaded
+2022-04-15 17:55:13.262171 log new session created
+2022-04-15 17:55:16.723428 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 17:55:16.723467 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 17:55:16.723595 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723611 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723622 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723628 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723639 load_game_rules tn_action - ['2,4,6,8', '2,3', '1', '0,None'] : not loaded
+2022-04-15 17:55:16.723724 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 17:55:16.723745 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 17:55:16.723852 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723866 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723873 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723881 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 17:55:16.723892 load_game_rules tn_action - ['2,4,6,8', '1', '2,3', '0,None'] : not loaded
+2022-04-15 18:05:53.249197 log new session created
+2022-04-15 18:05:56.557730 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:05:56.557780 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:05:56.557873 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:05:56.557882 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:05:56.557888 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:05:56.557894 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:05:56.557900 load_game_rules tn_action - ['2,4,6,8', '2,3', '1', '0,None'] : not loaded
+2022-04-15 18:05:56.558067 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:05:56.558105 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:05:56.558288 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:05:56.558294 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:05:56.558299 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:05:56.558303 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:05:56.558308 load_game_rules tn_action - ['2,4,6,8', '1', '2,3', '0,None'] : not loaded
+2022-04-15 18:06:19.868238 log new session created
+2022-04-15 18:06:22.571963 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:06:22.571999 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:06:22.572087 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572096 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572102 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572108 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572114 load_game_rules tn_action - ['2,4,6,8', '2,3', '1', '0,None'] : not loaded
+2022-04-15 18:06:22.572171 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:06:22.572185 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:06:22.572321 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572329 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572335 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572341 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:06:22.572346 load_game_rules tn_action - ['2,4,6,8', '1', '2,3', '0,None'] : not loaded
+2022-04-15 18:10:25.321401 log new session created
+2022-04-15 18:10:28.058046 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:10:28.058080 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:10:28.058168 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058177 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058184 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058190 load_game_rules tn_action -['2,4,6,8', '2,3', '1', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058196 load_game_rules tn_action - ['2,4,6,8', '2,3', '1', '0,None'] : not loaded
+2022-04-15 18:10:28.058254 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:10:28.058268 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:10:28.058410 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058417 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058424 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058430 load_game_rules tn_action -['2,4,6,8', '1', '2,3', '0,None'] last : not suitable values
+2022-04-15 18:10:28.058436 load_game_rules tn_action - ['2,4,6,8', '1', '2,3', '0,None'] : not loaded
+2022-04-15 18:17:19.553711 log new session created
+2022-04-15 18:17:22.486837 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:17:22.486873 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:17:22.487023 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:17:22.487038 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:19:08.245115 log new session created
+2022-04-15 18:19:12.031891 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:19:12.031932 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:19:12.032082 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:19:12.032097 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:23:45.422065 log new session created
+2022-04-15 18:23:48.808413 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:23:48.808448 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:23:48.808599 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:23:48.808615 load_game_rules tn_replace - [''] : no-numbers found
+2022-04-15 18:30:20.033106 log new session created
+2022-04-15 18:30:23.342251 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:30:35.587076 log new session created
+2022-04-15 18:30:38.461042 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:30:38.461216 load_game_rules tn_jump - [''] : no-numbers found
+2022-04-15 18:31:52.491259 log new session created
+2022-04-15 18:32:10.576623 log log closed correctly
+2022-04-15 18:32:26.910007 log new session created
+2022-04-15 18:36:15.761205 log new session created
+2022-04-15 18:36:37.124923 log log closed correctly
+2022-04-15 19:45:18.142770 log new session created
+2022-04-15 19:45:21.607478 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:45:21.607513 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:45:33.709074 log new session created
+2022-04-15 19:45:36.287559 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:45:36.287595 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:46:14.298119 log new session created
+2022-04-15 19:46:16.987799 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:46:16.987834 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:46:28.741976 log log closed correctly
+2022-04-15 19:48:21.811214 log new session created
+2022-04-15 19:48:24.986915 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:48:24.986951 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:49:00.820239 log new session created
+2022-04-15 19:49:03.849344 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:49:03.849396 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:50:54.230199 log new session created
+2022-04-15 19:50:57.066391 load_game_rules gm_brd_sp_add - ['13,13,2', '13,13,3'] : num of sets is not 3
+2022-04-15 19:50:57.066458 load_game_rules gm_brd_sp_add - ['1,1,1', '1,13,2'] : num of sets is not 3
+2022-04-15 19:51:48.866986 log new session created
+2022-04-15 19:54:54.165445 log new session created
+2022-04-15 19:55:25.051850 log log closed correctly
+2022-04-15 20:09:48.886121 log new session created
+2022-04-15 20:10:48.159611 log new session created
+2022-04-15 20:11:55.323372 log new session created
+2022-04-15 20:13:08.124417 log new session created
+2022-04-15 20:14:14.597206 log new session created
+2022-04-15 20:14:42.132280 log new session created
+2022-04-15 20:23:58.794938 log new session created
+2022-04-15 20:26:13.570515 log log closed correctly
+2022-04-15 20:28:11.737923 log new session created
+2022-04-15 20:29:06.511358 log new session created
+2022-04-15 20:30:16.712652 log new session created
+2022-04-15 20:31:06.487238 log new session created
+2022-04-15 20:31:29.753687 log new session created
+2022-04-15 20:32:13.182334 log new session created
+2022-04-15 20:32:25.541535 log log closed correctly
+2022-04-15 21:10:59.953136 log new session created
+2022-04-15 21:12:35.517917 log new session created
+2022-04-15 21:15:38.032431 log new session created
+2022-04-15 21:15:59.084908 log new session created
+2022-04-15 21:16:56.433088 log new session created
+2022-04-15 22:02:15.933055 log new session created
+2022-04-15 22:03:49.199498 log new session created
+2022-04-15 22:05:39.634080 log new session created
+2022-04-15 22:08:36.517132 log new session created
+2022-04-15 22:19:53.484346 log new session created
+2022-04-15 22:23:19.083684 log new session created
+2022-04-15 22:26:38.937743 log new session created
+2022-04-15 22:27:42.323732 log new session created
+2022-04-15 22:29:01.750712 log log closed correctly
+2022-04-15 22:29:21.384120 log new session created
+2022-04-15 22:31:35.085662 log new session created
+2022-04-15 22:34:44.119611 log new session created
+2022-04-15 22:35:10.226332 log log closed correctly
+2022-04-15 22:35:14.372004 log new session created
+2022-04-15 22:39:24.152793 log new session created
+2022-04-15 22:40:10.379575 log new session created
+2022-04-15 22:41:55.790800 log new session created
+2022-04-15 22:44:07.785025 log new session created
+2022-04-15 22:48:31.651022 log new session created
+2022-04-15 22:49:24.371935 log log closed correctly
+2022-04-15 22:50:41.335634 log new session created
+2022-04-15 22:54:44.498918 log new session created
+2022-04-15 22:56:47.613770 log new session created
+2022-04-15 22:57:40.517807 log new session created
+2022-04-15 23:02:10.694821 log new session created
+2022-04-15 23:04:21.887098 log new session created
+2022-04-15 23:15:03.125275 log new session created
+2022-04-15 23:15:29.687292 log new session created
+2022-04-15 23:15:57.438513 log log closed correctly
+2022-04-15 23:18:57.508177 log new session created
+2022-04-15 23:19:09.546787 log log closed correctly
+2022-04-15 23:21:23.068744 log new session created
+2022-04-15 23:23:27.440460 log new session created
+2022-04-15 23:25:30.516121 log new session created
+2022-04-15 23:28:40.641606 log new session created
+2022-04-15 23:31:11.542236 log new session created
+2022-04-15 23:32:15.343492 log log closed correctly
+2022-04-16 00:32:09.834798 log new session created
+2022-04-16 00:32:40.393114 log log closed correctly
+2022-04-16 00:34:35.141607 log new session created
+2022-04-16 00:34:46.894144 log log closed correctly
+2022-04-16 00:54:37.209832 log new session created
+2022-04-16 00:54:44.246341 log log closed correctly
+2022-04-16 00:55:34.377977 log new session created
+2022-04-16 00:55:37.166648 log log closed correctly
+2022-04-16 00:56:13.829558 log new session created
+2022-04-16 00:56:18.431953 log log closed correctly
+2022-04-16 00:56:48.141278 log new session created
+2022-04-16 00:56:51.239957 log log closed correctly
+2022-04-16 00:57:06.953786 log new session created
+2022-04-16 00:57:13.956015 log log closed correctly
+2022-04-16 01:00:46.272489 log new session created
+2022-04-16 01:01:00.938232 log log closed correctly
+2022-04-16 01:02:37.375804 log new session created
+2022-04-16 01:02:46.845306 log log closed correctly
+2022-04-16 01:06:24.180568 log new session created
+2022-04-16 01:06:30.000361 log log closed correctly
+2022-04-16 14:22:23.346227 log new session created
+2022-04-16 14:22:26.791635 load_game_rules game_brd_add -[1, 1, '3'] : value out of range
+2022-04-16 14:22:26.791665 load_game_rules game_brd_add -[1, 13, '3'] : value out of range
+2022-04-16 14:22:26.791687 load_game_rules game_brd_add -[13, 1, '3'] : value out of range
+2022-04-16 14:22:26.791698 load_game_rules game_brd_add -[13, 13, '3'] : value out of range
+2022-04-16 14:22:48.235176 log log closed correctly
+2022-04-16 14:24:38.916780 log new session created
+2022-04-16 14:24:42.245508 load_game_rules game_brd_add - [1, 0, '3'] : value out of range
+2022-04-16 14:24:42.245539 load_game_rules game_brd_add - [1, 12, '3'] : value out of range
+2022-04-16 14:24:42.245563 load_game_rules game_brd_add - [13, 0, '3'] : value out of range
+2022-04-16 14:24:42.245574 load_game_rules game_brd_add - [13, 12, '3'] : value out of range
+2022-04-16 14:24:46.129059 log log closed correctly
+2022-04-16 14:26:18.688753 log new session created
+2022-04-16 14:26:22.028434 load_game_rules game_brd_add - [0, 0, '3'] : value out of range
+2022-04-16 14:26:22.028462 load_game_rules game_brd_add - [0, 12, '3'] : value out of range
+2022-04-16 14:26:22.028485 load_game_rules game_brd_add - [12, 0, '3'] : value out of range
+2022-04-16 14:26:22.028496 load_game_rules game_brd_add - [12, 12, '3'] : value out of range
+2022-04-16 14:26:24.629506 log log closed correctly
+2022-04-16 14:28:34.679846 log new session created
+2022-04-16 14:28:37.818647 load_game_rules game_brd_add - [0, 0, '3'] : value out of range
+2022-04-16 14:28:37.818686 load_game_rules game_brd_add - [0, 12, '3'] : value out of range
+2022-04-16 14:28:37.818719 load_game_rules game_brd_add - [12, 0, '3'] : value out of range
+2022-04-16 14:28:37.818740 load_game_rules game_brd_add - [12, 12, '3'] : value out of range
+2022-04-16 14:29:01.997265 log new session created
+2022-04-16 14:29:05.242400 load_game_rules game_brd_add - [0, 0, '3'] : value out of range
+2022-04-16 14:29:05.242437 load_game_rules game_brd_add - [0, 12, '3'] : value out of range
+2022-04-16 14:29:05.242469 load_game_rules game_brd_add - [12, 0, '3'] : value out of range
+2022-04-16 14:29:05.242491 load_game_rules game_brd_add - [12, 12, '3'] : value out of range
+2022-04-16 14:29:38.611058 log new session created
+2022-04-16 14:29:42.139508 load_game_rules game_brd_add - [0, 0, '3'] : value out of range!
+2022-04-16 14:29:42.139538 load_game_rules game_brd_add - [0, 12, '3'] : value out of range!
+2022-04-16 14:29:42.139561 load_game_rules game_brd_add - [12, 0, '3'] : value out of range!
+2022-04-16 14:29:42.139571 load_game_rules game_brd_add - [12, 12, '3'] : value out of range!
+2022-04-16 14:29:49.013701 log log closed correctly
+2022-04-16 14:30:27.258106 log new session created
+2022-04-16 14:30:30.330259 load_game_rules game_brd_add - [0, 0, '3'] : value out of range
+2022-04-16 14:30:30.330294 load_game_rules game_brd_add - [0, 12, '3'] : value out of range
+2022-04-16 14:30:30.330323 load_game_rules game_brd_add - [12, 0, '3'] : value out of range
+2022-04-16 14:30:30.330339 load_game_rules game_brd_add - [12, 12, '3'] : value out of range
+2022-04-16 14:30:42.319986 log new session created
+2022-04-16 14:30:45.150119 load_game_rules game_brd_add - [0, 0, '3'] : value out of range
+2022-04-16 14:30:45.150149 load_game_rules game_brd_add - [0, 12, '3'] : value out of range
+2022-04-16 14:30:45.150175 load_game_rules game_brd_add - [12, 0, '3'] : value out of range
+2022-04-16 14:30:45.150191 load_game_rules game_brd_add - [12, 12, '3'] : value out of range
+2022-04-16 14:30:47.040613 log log closed correctly
+2022-04-16 14:37:53.415587 log new session created
+2022-04-16 14:38:03.953176 log log closed correctly
+2022-04-16 14:38:46.083530 log new session created
+2022-04-16 14:39:16.831034 log new session created
+2022-04-16 14:41:38.541781 log new session created
+2022-04-16 14:42:13.858011 log new session created
+2022-04-16 14:42:29.676662 log new session created
+2022-04-16 14:44:10.014391 log new session created
+2022-04-16 15:06:22.567401 log new session created
+2022-04-16 15:06:53.939220 log new session created
+2022-04-16 15:08:05.958699 log new session created
+2022-04-16 15:20:05.926358 log new session created
+2022-04-16 15:20:22.506241 log new session created
+2022-04-16 15:21:34.413816 log new session created
+2022-04-16 15:22:06.074517 log log closed correctly
+2022-04-16 15:36:56.371312 log new session created
+2022-04-16 15:38:29.689885 log log closed correctly
+2022-04-16 15:38:31.686205 log new session created
+2022-04-16 15:39:22.026924 log new session created
+2022-04-16 15:39:49.252729 log log closed correctly
+2022-04-16 15:40:56.805480 log new session created
+2022-04-16 15:41:20.916810 log new session created
+2022-04-16 15:41:41.031489 log new session created
+2022-04-16 15:41:59.625412 log log closed correctly
+2022-04-16 15:42:12.337593 log new session created
+2022-04-16 15:42:42.185885 log log closed correctly
+2022-04-16 15:43:30.798391 log new session created
+2022-04-16 15:45:04.266542 log log closed correctly
+2022-04-16 15:46:23.927530 log new session created
+2022-04-16 15:46:47.362505 log log closed correctly
+2022-04-16 16:41:10.253117 log new session created
+2022-04-16 17:02:53.748625 log new session created
+2022-04-16 17:03:13.236348 log log closed correctly
+2022-04-16 17:10:32.554612 log new session created
+2022-04-16 17:11:01.158180 log log closed correctly
+2022-04-16 17:11:41.990990 log new session created
+2022-04-16 17:11:58.491166 log log closed correctly
+2022-04-16 17:13:47.732816 log new session created
+2022-04-16 17:14:05.051130 log log closed correctly
+2022-04-16 17:16:07.030131 log new session created
+2022-04-16 17:17:00.381923 log new session created
+2022-04-16 17:20:24.567448 log log closed correctly
+2022-04-16 17:20:34.291108 log new session created
+2022-04-16 17:23:24.421836 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:23:24.421860 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:24.421866 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:24.421881 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:23:24.421889 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:23:27.545966 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:23:27.545986 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:27.545993 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:27.546011 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:23:27.546021 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:23:31.613158 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:23:31.613178 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:31.613185 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:23:31.613203 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:23:31.613213 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:24:08.935799 log log closed correctly
+2022-04-16 17:24:28.315269 log new session created
+2022-04-16 17:24:43.514355 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:24:43.514382 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:24:43.514389 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:24:43.514410 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:24:43.514421 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:25:19.918369 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:25:19.918390 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:25:19.918398 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:25:19.918416 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:25:19.918426 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:25:49.074899 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:25:49.074917 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:25:49.074923 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:25:49.074937 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:25:49.074945 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:26:45.821035 log new session created
+2022-04-16 17:26:51.556044 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:26:51.556073 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:26:51.556081 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:26:51.556103 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:26:51.556114 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:27:04.496840 log new session created
+2022-04-16 17:27:07.976115 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:27:07.976140 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:27:07.976148 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:27:07.976170 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:27:07.976179 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:27:58.270790 log new session created
+2022-04-16 17:28:01.604024 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:28:01.604046 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:28:01.604052 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:28:01.604069 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:28:01.604078 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:32:41.611375 log new session created
+2022-04-16 17:32:44.776521 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:32:44.776547 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:32:44.776555 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:32:44.776577 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:32:44.776587 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:33:56.873506 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:33:56.873526 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:33:56.873533 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:33:56.873552 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:33:56.873562 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:34:44.497295 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:34:44.497314 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:34:44.497321 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:34:44.497339 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:34:44.497349 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:34:55.988654 log new session created
+2022-04-16 17:34:59.013907 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:34:59.013928 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:34:59.013934 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:34:59.013952 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:34:59.013960 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:35:35.757645 log new session created
+2022-04-16 17:35:38.771167 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:35:38.771199 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:35:38.771208 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:35:38.771231 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:35:38.771241 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:37:11.358309 log new session created
+2022-04-16 17:37:14.255768 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:37:14.255795 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:37:14.255803 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:37:14.255824 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:37:14.255834 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:37:49.175377 log new session created
+2022-04-16 17:37:52.664989 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:37:52.665015 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:37:52.665023 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:37:52.665045 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:37:52.665054 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:39:50.884908 log new session created
+2022-04-16 17:39:55.255007 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 17:39:55.255032 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:39:55.255040 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 17:39:55.255061 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 17:39:55.255072 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 17:41:18.880183 log log closed correctly
+2022-04-16 18:33:14.906203 log new session created
+2022-04-16 18:33:18.912993 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 18:33:18.913012 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:33:18.913016 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:33:18.913030 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 18:33:18.913035 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 18:33:21.143867 log log closed correctly
+2022-04-16 18:40:22.020652 log new session created
+2022-04-16 18:40:26.002745 log log closed correctly
+2022-04-16 18:52:45.373421 log new session created
+2022-04-16 18:52:49.134365 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 18:52:49.134392 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:52:49.134399 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:52:49.134418 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 18:52:49.134427 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 18:52:55.096214 log log closed correctly
+2022-04-16 18:53:14.020032 log new session created
+2022-04-16 18:53:17.677585 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 18:53:17.677616 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:53:17.677623 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 18:53:17.677642 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 18:53:17.677651 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 18:53:22.801739 log log closed correctly
+2022-04-16 19:10:31.042993 log new session created
+2022-04-16 19:10:36.072398 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:10:36.072421 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:10:36.072429 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:10:36.072451 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:10:36.072462 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:10:42.047744 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:10:42.047766 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:10:42.047773 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:10:42.047792 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:10:42.047801 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:10:44.665879 log log closed correctly
+2022-04-16 19:14:23.052943 log new session created
+2022-04-16 19:14:47.802477 log new session created
+2022-04-16 19:15:04.943623 log new session created
+2022-04-16 19:16:18.574534 log new session created
+2022-04-16 19:26:49.125075 log new session created
+2022-04-16 19:26:52.573580 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:26:52.573602 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:26:52.573607 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:26:52.573624 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:26:52.573631 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:26:57.982521 log log closed correctly
+2022-04-16 19:28:55.772633 log new session created
+2022-04-16 19:28:59.093362 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:28:59.093377 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:28:59.093381 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:28:59.093396 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:28:59.093402 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:29:05.516209 log log closed correctly
+2022-04-16 19:29:42.559226 log new session created
+2022-04-16 19:29:45.667033 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:29:45.667049 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:29:45.667054 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:29:45.667069 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:29:45.667075 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:29:51.542141 log log closed correctly
+2022-04-16 19:38:07.232308 log new session created
+2022-04-16 19:38:09.470631 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:38:09.470648 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:38:09.470653 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:38:09.470668 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:38:09.470675 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:38:17.871262 log log closed correctly
+2022-04-16 19:44:42.562275 log new session created
+2022-04-16 19:44:44.884083 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:44:44.884101 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:44:44.884107 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:44:44.884155 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:44:44.884163 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:44:57.485527 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:44:57.485547 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:44:57.485554 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:44:57.485572 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:44:57.485582 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:45:00.673811 log log closed correctly
+2022-04-16 19:46:11.053312 log new session created
+2022-04-16 19:46:14.287895 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:46:14.287912 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:46:14.287917 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:46:14.287931 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:46:14.287938 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:46:39.677211 log log closed correctly
+2022-04-16 19:49:29.161435 log new session created
+2022-04-16 19:49:32.217251 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:49:32.217265 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:49:32.217270 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:49:32.217285 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:49:32.217291 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:49:44.880463 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:49:44.880477 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:49:44.880482 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:49:44.880495 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:49:44.880501 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:50:06.944787 log log closed correctly
+2022-04-16 19:54:14.064796 log new session created
+2022-04-16 19:54:17.338816 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:54:17.338830 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:54:17.338835 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:54:17.338849 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:54:17.338856 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:54:39.754441 log log closed correctly
+2022-04-16 19:55:25.484347 log new session created
+2022-04-16 19:55:28.570771 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:55:28.570788 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:55:28.570793 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:55:28.570807 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:55:28.570813 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:55:38.925911 log log closed correctly
+2022-04-16 19:57:33.984644 log new session created
+2022-04-16 19:57:42.643074 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:57:42.643091 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:57:42.643096 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:57:42.643111 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:57:42.643118 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:57:57.418564 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:57:57.418578 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:57:57.418583 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:57:57.418596 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:57:57.418603 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:58:15.948855 log log closed correctly
+2022-04-16 19:58:21.879819 log new session created
+2022-04-16 19:58:24.608720 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:58:24.608735 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:58:24.608740 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:58:24.608755 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:58:24.608762 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:59:18.183528 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:59:18.183542 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:59:18.183547 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:59:18.183559 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:59:18.183566 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 19:59:37.182594 log log closed correctly
+2022-04-16 19:59:41.671489 log new session created
+2022-04-16 19:59:47.104526 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 19:59:47.104542 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:59:47.104547 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 19:59:47.104561 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 19:59:47.104567 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:00:15.542189 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:00:15.542202 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:00:15.542207 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:00:15.542219 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:00:15.542225 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:00:32.288263 log log closed correctly
+2022-04-16 20:01:28.648228 log new session created
+2022-04-16 20:01:31.798960 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:01:31.798978 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:31.798982 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:31.798996 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:01:31.799003 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:01:43.970022 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:01:43.970036 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:43.970041 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:43.970054 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:01:43.970060 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:01:58.355222 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:01:58.355242 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:58.355249 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:01:58.355267 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:01:58.355277 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:07:59.159663 log log closed correctly
+2022-04-16 20:08:45.205289 log new session created
+2022-04-16 20:08:48.565597 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:08:48.565613 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:08:48.565618 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:08:48.565631 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:08:48.565638 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:09:08.043859 log log closed correctly
+2022-04-16 20:15:05.966646 log new session created
+2022-04-16 20:15:09.025212 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:15:09.025225 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:15:09.025228 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:15:09.025239 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:15:09.025244 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:15:48.071056 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:15:48.071069 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:15:48.071074 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:15:48.071086 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:15:48.071092 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:15:58.618554 log log closed correctly
+2022-04-16 20:17:21.375627 log new session created
+2022-04-16 20:17:30.815090 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:17:30.815105 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:17:30.815110 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:17:30.815123 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:17:30.815130 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:19:46.034526 log new session created
+2022-04-16 20:19:50.268775 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:19:50.268792 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:19:50.268797 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:19:50.268812 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:19:50.268820 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:20:01.366744 log new session created
+2022-04-16 20:20:12.393386 log new session created
+2022-04-16 20:20:14.063332 log new session created
+2022-04-16 20:20:18.760640 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:20:18.760657 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:20:18.760662 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:20:18.760676 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:20:18.760683 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:21:01.166755 log new session created
+2022-04-16 20:21:04.459664 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:21:04.459683 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:21:04.459688 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:21:04.459702 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:21:04.459708 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:21:18.735337 log log closed correctly
+2022-04-16 20:21:31.207301 log new session created
+2022-04-16 20:21:34.709921 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:21:34.709936 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:21:34.709941 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:21:34.709955 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:21:34.709961 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:21:57.718459 log log closed correctly
+2022-04-16 20:22:30.202960 log new session created
+2022-04-16 20:22:35.644443 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:22:35.644461 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:22:35.644466 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:22:35.644480 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:22:35.644487 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:22:42.062378 log log closed correctly
+2022-04-16 20:26:07.484955 log new session created
+2022-04-16 20:26:10.651585 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:26:10.651611 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:10.651618 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:10.651639 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:26:10.651649 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:26:20.028169 log new session created
+2022-04-16 20:26:22.705329 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:26:22.705346 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:22.705351 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:22.705364 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:26:22.705371 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:26:30.238118 log new session created
+2022-04-16 20:26:33.786579 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:26:33.786600 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:33.786606 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:33.786622 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:26:33.786630 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:26:41.250951 log new session created
+2022-04-16 20:26:44.796221 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:26:44.796238 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:44.796243 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:26:44.796257 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:26:44.796263 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:32:29.034470 log new session created
+2022-04-16 20:32:32.018216 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:32:32.018236 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:32:32.018242 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:32:32.018258 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:32:32.018265 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:32:44.779059 log log closed correctly
+2022-04-16 20:33:19.209378 log new session created
+2022-04-16 20:33:23.355211 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:33:23.355227 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:33:23.355232 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:33:23.355247 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:33:23.355253 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:33:49.361580 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:33:49.361594 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:33:49.361599 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:33:49.361612 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:33:49.361618 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:34:05.693463 log log closed correctly
+2022-04-16 20:34:11.990660 log new session created
+2022-04-16 20:34:15.545719 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:34:15.545735 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:15.545740 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:15.545755 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:34:15.545762 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:34:44.525810 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:34:44.525824 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:44.525829 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:44.525842 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:34:44.525848 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:34:58.765542 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:34:58.765556 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:58.765560 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:34:58.765573 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:34:58.765579 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:35:25.793229 log new session created
+2022-04-16 20:35:29.070540 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:35:29.070557 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:35:29.070562 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:35:29.070577 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:35:29.070583 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:36:17.317258 log new session created
+2022-04-16 20:36:20.520561 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:36:20.520577 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:36:20.520582 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:36:20.520597 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:36:20.520603 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:36:41.537169 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:36:41.537186 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:36:41.537190 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:36:41.537203 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:36:41.537209 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:36:53.072853 log log closed correctly
+2022-04-16 20:37:09.436664 log new session created
+2022-04-16 20:37:12.507375 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:37:12.507390 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:37:12.507395 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:37:12.507409 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:37:12.507416 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:37:23.361307 log log closed correctly
+2022-04-16 20:37:35.785068 log new session created
+2022-04-16 20:37:38.523987 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:37:38.524003 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:37:38.524008 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:37:38.524023 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:37:38.524030 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:38:34.381911 log new session created
+2022-04-16 20:38:37.730708 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:38:37.730729 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:38:37.730735 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:38:37.730751 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:38:37.730758 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:38:44.872967 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:38:44.872980 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:38:44.872985 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:38:44.872997 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:38:44.873004 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:39:00.309314 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:39:00.309328 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:39:00.309333 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:39:00.309345 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:39:00.309351 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:39:10.741029 log log closed correctly
+2022-04-16 20:41:31.518131 log new session created
+2022-04-16 20:41:35.129515 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:41:35.129531 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:41:35.129536 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:41:35.129550 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:41:35.129557 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:41:54.089060 log log closed correctly
+2022-04-16 20:42:30.707487 log new session created
+2022-04-16 20:42:33.769991 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:42:33.770007 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:42:33.770011 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:42:33.770025 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:42:33.770032 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:42:46.750006 log log closed correctly
+2022-04-16 20:43:05.526801 log new session created
+2022-04-16 20:43:08.647594 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:43:08.647610 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:43:08.647615 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:43:08.647630 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:43:08.647636 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:43:19.805421 log log closed correctly
+2022-04-16 20:45:04.485206 log new session created
+2022-04-16 20:45:07.931111 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:45:07.931127 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:07.931132 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:07.931146 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:45:07.931153 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:45:25.051024 log log closed correctly
+2022-04-16 20:45:26.864522 log new session created
+2022-04-16 20:45:33.176156 log log closed correctly
+2022-04-16 20:45:42.101010 log new session created
+2022-04-16 20:45:48.274016 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:45:48.274032 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:48.274037 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:48.274051 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:45:48.274058 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:45:59.898606 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:45:59.898620 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:59.898624 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:45:59.898637 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:45:59.898643 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:46:08.802519 log log closed correctly
+2022-04-16 20:46:23.271076 log new session created
+2022-04-16 20:46:26.367903 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:46:26.367918 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:46:26.367923 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:46:26.367937 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:46:26.367944 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:46:34.666429 log log closed correctly
+2022-04-16 20:46:40.654731 log new session created
+2022-04-16 20:46:44.276120 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 20:46:44.276136 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:46:44.276141 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 20:46:44.276155 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 20:46:44.276161 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 20:53:45.387186 log new session created
+2022-04-16 20:53:51.665264 load_game_rules file  not exists. create empty
+2022-04-16 21:00:24.809094 log new session created
+2022-04-16 21:00:41.694140 log log closed correctly
+2022-04-16 21:01:00.482888 log new session created
+2022-04-16 21:02:00.281666 log log closed correctly
+2022-04-16 21:05:43.077678 log new session created
+2022-04-16 21:06:08.176211 log new session created
+2022-04-16 21:06:23.439971 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 21:06:23.439997 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:06:23.440004 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:06:23.440025 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 21:06:23.440036 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 21:06:54.496878 log new session created
+2022-04-16 21:07:20.850225 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 21:07:20.850251 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:07:20.850259 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:07:20.850281 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 21:07:20.850291 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 21:07:38.136862 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 21:07:38.136884 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:07:38.136891 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:07:38.136910 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 21:07:38.136920 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 21:09:09.308762 log new session created
+2022-04-16 21:09:20.199717 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 21:09:20.199747 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:09:20.199755 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:09:20.199777 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 21:09:20.199788 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 21:09:27.164566 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 21:09:27.164587 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:09:27.164594 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 21:09:27.164614 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 21:09:27.164624 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 21:09:39.101136 log log closed correctly
+2022-04-16 22:05:03.984956 log new session created
+2022-04-16 22:10:27.676208 log new session created
+2022-04-16 22:10:40.914523 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 22:10:40.914550 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:10:40.914557 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:10:40.914579 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 22:10:40.914590 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 22:10:45.957942 log log closed correctly
+2022-04-16 22:11:25.373162 log new session created
+2022-04-16 22:12:10.992835 log new session created
+2022-04-16 22:12:26.489088 log new session created
+2022-04-16 22:13:27.392861 log new session created
+2022-04-16 22:15:51.198831 log new session created
+2022-04-16 22:16:04.736451 log log closed correctly
+2022-04-16 22:18:04.139984 log new session created
+2022-04-16 22:18:10.267270 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 22:18:10.267300 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:18:10.267308 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:18:10.267330 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 22:18:10.267340 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 22:18:15.294458 log log closed correctly
+2022-04-16 22:24:34.508357 log new session created
+2022-04-16 22:24:45.750326 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 22:24:45.750350 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:24:45.750358 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 22:24:45.750378 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 22:24:45.750389 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 22:24:51.328006 log log closed correctly
+2022-04-16 23:10:07.691612 log new session created
+2022-04-16 23:10:17.089430 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:17.089639 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:17.089836 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:17.090024 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:50.444750 log new session created
+2022-04-16 23:10:58.416813 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:58.417021 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:58.417223 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:10:58.417413 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:11:46.725976 log log closed correctly
+2022-04-16 23:16:56.382843 log new session created
+2022-04-16 23:17:07.272666 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:17:07.272876 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:17:07.273075 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:17:07.273264 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:17:38.417378 log log closed correctly
+2022-04-16 23:19:51.056887 log new session created
+2022-04-16 23:20:27.603036 log new session created
+2022-04-16 23:20:33.389523 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:20:33.389737 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:20:33.389932 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:20:33.390128 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:21:38.774254 log new session created
+2022-04-16 23:22:24.363332 log new session created
+2022-04-16 23:22:30.080739 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:22:30.080952 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:22:30.081146 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:22:30.081337 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:22:33.510699 log log closed correctly
+2022-04-16 23:24:25.249727 log new session created
+2022-04-16 23:24:31.064061 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:31.064278 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:31.064531 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:31.064737 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:46.321968 log new session created
+2022-04-16 23:24:51.691636 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:51.691858 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:51.692052 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:24:51.692247 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:26:03.171679 log new session created
+2022-04-16 23:26:09.311356 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:26:09.311575 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:26:09.311769 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:26:09.311963 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:26:28.004408 log log closed correctly
+2022-04-16 23:28:09.952034 log new session created
+2022-04-16 23:28:22.560031 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:28:22.560247 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:28:22.560441 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:28:22.560630 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:28:31.827227 log log closed correctly
+2022-04-16 23:30:22.630558 log new session created
+2022-04-16 23:30:28.987615 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:30:28.987833 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:30:28.988029 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:30:28.988216 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:35:29.902665 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 23:35:29.902686 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:35:29.902693 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:35:29.902712 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 23:35:29.902721 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 23:36:54.668127 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 23:36:54.668152 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:36:54.668159 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:36:54.668178 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 23:36:54.668187 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 23:37:14.898962 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-16 23:37:14.898984 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:37:14.898991 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-16 23:37:14.899009 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-16 23:37:14.899019 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-16 23:37:31.500620 log log closed correctly
+2022-04-16 23:38:09.712420 log new session created
+2022-04-16 23:38:15.626188 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:38:15.626408 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:38:15.626614 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:38:15.626815 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:41:11.683678 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:41:11.683887 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:41:11.684085 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:41:11.684278 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:43:40.949780 log new session created
+2022-04-16 23:43:47.821571 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:43:47.821791 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:43:47.821986 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:43:47.822180 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:44:05.596182 log log closed correctly
+2022-04-16 23:44:33.075572 log new session created
+2022-04-16 23:44:38.944564 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:44:38.944781 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:44:38.944977 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:44:38.945170 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:44:49.023998 log log closed correctly
+2022-04-16 23:48:47.079555 log new session created
+2022-04-16 23:48:51.553955 log log closed correctly
+2022-04-16 23:50:22.899338 log new session created
+2022-04-16 23:50:29.058682 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:50:29.058909 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:50:29.059107 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:50:29.059304 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:51:11.361737 log new session created
+2022-04-16 23:51:27.105554 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:51:27.105775 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:51:27.105974 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:51:27.106163 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:57:06.119568 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:57:06.119792 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:57:06.119996 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:57:06.120191 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:58:35.311299 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:58:35.311521 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:58:35.311728 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:58:35.311934 load_game_rules tn_action - [''] : too small arguments
+2022-04-16 23:58:58.898897 log log closed correctly
+2022-04-17 01:11:36.296003 log new session created
+2022-04-17 01:11:47.280938 log log closed correctly
+2022-04-17 01:11:55.070416 log new session created
+2022-04-17 01:12:05.749287 log log closed correctly
+2022-04-17 11:07:09.345917 log new session created
+2022-04-17 11:07:18.472851 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-17 11:07:18.472882 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:07:18.472890 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:07:18.472912 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-17 11:07:18.472922 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-17 11:07:34.156490 log log closed correctly
+2022-04-17 11:08:33.370802 log new session created
+2022-04-17 11:08:39.303115 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-17 11:08:39.303144 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:08:39.303152 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:08:39.303173 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-17 11:08:39.303183 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-17 11:08:43.427549 log log closed correctly
+2022-04-17 11:09:17.125611 log new session created
+2022-04-17 11:09:24.847216 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-17 11:09:24.847247 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:09:24.847255 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:09:24.847278 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-17 11:09:24.847288 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-17 11:10:35.091748 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-17 11:10:35.091769 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:10:35.091776 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:10:35.091795 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-17 11:10:35.091805 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-17 11:10:48.309778 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-17 11:10:48.309800 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:10:48.309808 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-17 11:10:48.309826 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-17 11:10:48.309835 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-17 11:16:33.652663 log new session created
+2022-04-17 11:17:14.346610 log new session created
+2022-04-17 11:19:52.647853 log log closed correctly
+2022-04-17 11:20:01.413202 log new session created
+2022-04-17 11:20:17.228904 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:20:17.229159 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:20:17.229361 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:20:17.229557 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:20:23.337771 log log closed correctly
+2022-04-17 11:20:33.057825 log new session created
+2022-04-17 11:24:33.122191 log log closed correctly
+2022-04-17 11:24:54.327323 log new session created
+2022-04-17 11:25:00.499402 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:25:00.499630 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:25:00.499832 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:25:00.500039 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:25:05.793821 log log closed correctly
+2022-04-17 11:26:23.841269 log new session created
+2022-04-17 11:26:31.418431 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:27:44.347392 log new session created
+2022-04-17 11:27:50.224221 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:38:49.786817 log new session created
+2022-04-17 11:38:57.415229 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:39:35.425245 log new session created
+2022-04-17 11:39:40.952468 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:40:05.983918 log new session created
+2022-04-17 11:40:13.104333 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:49:04.946553 log new session created
+2022-04-17 11:49:12.202390 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 11:53:11.657911 log new session created
+2022-04-17 11:53:18.349125 load_game_rules tn_action - [''] : too small arguments
+2022-04-17 12:04:08.403009 log new session created
+2022-04-17 12:08:29.165076 log log closed correctly
+2022-04-18 19:44:44.989370 log new session created
+2022-04-18 19:44:51.706153 load_game_rules game_brd_add -[1, '7', '1'] : value out of range
+2022-04-18 19:44:51.706181 load_game_rules game_brd_add -[1, '8', '1'] : value out of range
+2022-04-18 19:44:51.706193 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:44:51.706203 load_game_rules game_brd_add -[2, '7', '1'] : value out of range
+2022-04-18 19:44:51.706299 load_game_rules game_brd_add -[5, '7', '2'] : value out of range
+2022-04-18 19:44:51.706309 load_game_rules game_brd_add -[6, '7', '2'] : value out of range
+2022-04-18 19:44:51.706318 load_game_rules game_brd_add -[8, '7', '2'] : value out of range
+2022-04-18 19:44:51.706328 load_game_rules game_brd_add -[9, '7', '2'] : value out of range
+2022-04-18 19:44:51.706352 load_game_rules game_brd_add -[7, '7', '3'] : value out of range
+2022-04-18 19:44:51.706398 load_game_rules gm_brd_sp_add -['13', '13', '2'] : value width out of range
+2022-04-18 19:44:51.706839 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:44:51.706860 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:44:51.706871 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:44:51.706878 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:44:51.706897 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:44:51.706903 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:44:51.706909 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:44:51.706926 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:44:51.706935 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:45:30.450190 log log closed correctly
+2022-04-18 19:48:41.640637 log new session created
+2022-04-18 19:49:15.155776 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:49:15.156481 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:49:15.156504 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:49:15.156516 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:49:15.156522 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:49:15.156540 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:49:15.156547 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:49:15.156552 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:49:15.156569 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:49:15.156578 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:49:28.316416 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:49:28.316865 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:49:28.316884 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:49:28.316894 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:49:28.316899 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:49:28.316914 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:49:28.316920 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:49:28.316924 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:49:28.316938 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:49:28.316945 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:50:25.993325 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:50:25.993957 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:50:25.993991 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:50:25.994003 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:50:25.994021 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:50:25.994042 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:50:25.994048 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:50:25.994054 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:50:25.994072 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:50:25.994081 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:51:46.381004 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:51:46.381582 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:51:46.381606 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:51:46.381617 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:51:46.381624 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:51:46.381643 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:51:46.381650 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:51:46.381656 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:51:46.381673 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:51:46.381682 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:52:04.488393 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:52:04.488967 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:52:04.488991 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:52:04.489002 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:52:04.489009 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:52:04.489028 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:52:04.489035 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:52:04.489040 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:52:04.489058 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:52:04.489066 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:52:55.090828 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:52:55.091590 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:52:55.091622 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:52:55.091635 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:52:55.091642 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:52:55.091660 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:52:55.091666 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:52:55.091672 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:52:55.091688 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:52:55.091697 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:55:21.488763 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:55:21.489528 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:55:21.489552 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:55:21.489571 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:55:21.489579 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:55:21.489599 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:55:21.489606 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:55:21.489611 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:55:21.489628 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:55:21.489637 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:55:56.087177 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:55:56.087943 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:55:56.087967 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:55:56.087979 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:55:56.087985 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:55:56.088004 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:55:56.088012 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:55:56.088018 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:55:56.088035 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:55:56.088044 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:57:11.074483 log new session created
+2022-04-18 19:57:17.140641 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:57:17.141421 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:57:17.141446 load_game_rules win_cond_pos - ['13', '1', '3'] : value out of range
+2022-04-18 19:57:17.141457 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:57:17.141464 load_game_rules win_cond_pos - ['13', '13', '1'] : value out of range
+2022-04-18 19:57:17.141483 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:57:17.141489 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:57:17.141495 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:57:17.141512 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:57:17.141520 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 19:57:28.904725 log log closed correctly
+2022-04-18 19:58:42.999643 log new session created
+2022-04-18 19:58:49.057598 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 19:58:49.058371 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 19:58:49.058402 load_game_rules win_cond_pos - [10, '11', '1'] : value out of range
+2022-04-18 19:58:49.058422 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 19:58:49.058429 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:58:49.058435 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 19:58:49.058452 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 19:58:49.058461 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:03:18.326059 log log closed correctly
+2022-04-18 20:06:20.799956 log new session created
+2022-04-18 20:06:27.545992 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:06:27.546768 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:06:27.546811 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:06:27.546820 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:06:27.546826 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:06:27.546843 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:06:27.546853 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:07:28.728562 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:07:28.729331 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:07:28.729375 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:07:28.729384 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:07:28.729390 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:07:28.729408 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:07:28.729417 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:07:35.384880 log log closed correctly
+2022-04-18 20:08:39.932737 log new session created
+2022-04-18 20:09:49.338998 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:09:49.339771 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:09:49.339814 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:09:49.339822 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:09:49.339828 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:09:49.339845 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:09:49.339854 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:12:08.825923 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:12:08.826694 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:12:08.826735 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:12:08.826743 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:12:08.826750 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:12:08.826767 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:12:08.826776 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:12:46.375225 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:12:46.376004 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:12:46.376051 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:12:46.376059 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:12:46.376066 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:12:46.376083 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:12:46.376092 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:14:04.392889 load_game_rules game_brd_add -[1, '9', '1'] : value out of range
+2022-04-18 20:14:04.393675 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 20:14:04.393718 load_game_rules win_cond_pos: num_of_symbols != 3:['', '13', '13', '1']
+2022-04-18 20:14:04.393727 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:14:04.393733 load_game_rules win_cond_pos: num_of_symbols != 3:['']
+2022-04-18 20:14:04.393751 load_game_rules win_cond_pos - ['0', '4', '5'] : value out of range
+2022-04-18 20:14:04.393760 load_game_rules win_cond_pos - ['0', 3, '5'] : value out of range
+2022-04-18 20:16:30.314795 log log closed correctly
+2022-04-18 20:16:37.206508 log new session created
+2022-04-18 20:17:18.869236 log log closed correctly
+2022-04-18 23:45:43.180774 log new session created
+2022-04-18 23:45:49.835452 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 23:45:55.150856 log log closed correctly
+2022-04-18 23:48:23.835405 log new session created
+2022-04-18 23:51:14.690373 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 23:52:49.021445 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 23:54:56.334109 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 23:55:35.433041 load_game_rules win_cond_pos - [0, '13', '2'] : value out of range
+2022-04-18 23:58:54.639286 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-18 23:59:53.161512 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:02:25.501246 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:04:21.357688 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:04:26.789942 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:05:58.207949 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:06:56.659540 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:07:55.563480 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:27:26.961211 log log closed correctly
+2022-04-19 00:45:34.836284 log new session created
+2022-04-19 00:47:13.798574 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 00:48:53.639507 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 01:02:07.282041 log log closed correctly
+2022-04-19 17:04:24.596166 log new session created
+2022-04-19 17:04:43.523679 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-19 17:51:40.560547 log log closed correctly
+2022-04-21 14:52:01.641560 log new session created
+2022-04-21 14:52:20.720659 log log closed correctly
+2022-04-21 15:39:12.068908 log new session created
+2022-04-21 15:39:18.133130 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2022-04-21 15:39:19.825932 log log closed correctly
+2022-04-21 15:50:17.166976 log new session created
+2022-04-21 15:53:26.340652 log log closed correctly
+2022-04-21 16:04:22.576618 log new session created
+2022-04-21 16:09:49.938112 log log closed correctly
+2022-04-21 16:33:20.862803 log new session created
+2022-04-21 16:35:16.813574 log log closed correctly
+2022-04-30 21:14:10.896248 log new session created
+2022-04-30 21:21:23.460394 log log closed correctly
+2022-05-09 00:15:00.721715 log new session created
+2022-05-09 00:15:05.937050 log log closed correctly
+2023-01-03 17:06:33.243242 log new session created
+2023-01-03 17:06:51.670825 log log closed correctly
+2023-01-10 19:13:02.883959 log new session created
+2023-01-10 19:13:10.153321 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-10 19:13:36.974801 load_game_rules win_cond_pos - [0, '11', '2'] : value out of range
+2023-01-10 19:13:39.105522 log log closed correctly
+2023-01-18 18:34:44.596649 log new session created
+2023-01-18 18:35:52.776642 log log closed correctly
+2025-11-11 23:44:59.845987 log new session created
+2025-11-11 23:45:07.892438 log log closed correctly
